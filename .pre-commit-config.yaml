@@ -14,7 +14,7 @@ repos:
           - id: clippy
 
     - repo: https://github.com/EmbarkStudios/cargo-deny
-      rev: 0.20.2
+      rev: 0.22.0
       hooks:
           - id: cargo-deny
 
