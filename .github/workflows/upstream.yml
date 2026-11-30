@@ -35,7 +35,7 @@ jobs:
               uses: cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665 # v1.27.0
 
             - name: Install crates
-              run: cargo binstall --force -y dioxus-cli@0.7.9 leptosfmt@0.1.33 yew-fmt@0.6.3
+              run: cargo binstall --force -y dioxus-cli@0.7.10 leptosfmt@0.1.33 yew-fmt@0.6.3
 
             - name: Check for upstream releases
               run: cargo run -p scripts --bin upstream
