@@ -18,7 +18,7 @@ permissions:
 jobs:
     release:
         name: Release
-        uses: RustForWeb/.github/.github/workflows/release.yml@a274809f14e1aa38ab083978e1e3f2d2a8e58d29 # v1.0.4
+        uses: RustForWeb/.github/.github/workflows/release.yml@1eb0d276693a31a20809731314b00c52c9bcba32 # v1.0.6
         with:
             bump: ${{ inputs.bump }}
             bump-rust: true
