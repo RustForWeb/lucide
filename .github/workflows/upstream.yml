@@ -32,7 +32,7 @@ jobs:
                   target: wasm32-unknown-unknown
 
             - name: Install Cargo Binary Install
-              uses: cargo-bins/cargo-binstall@4b6fa09d0d1ef9740a0c332e31b9ae336f97efa0 # v1.28.0
+              uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
 
             - name: Install crates
               run: cargo binstall --force -y dioxus-cli@0.7.10 leptosfmt@0.1.34 yew-fmt@0.6.3
